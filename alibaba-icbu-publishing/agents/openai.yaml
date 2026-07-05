@@ -1,0 +1,4 @@
+interface:
+  display_name: "Alibaba ICBU Publish"
+  short_description: "Operate Alibaba ICBU listings"
+  default_prompt: "Use $alibaba-icbu-publishing whenever the task mentions Alibaba International Station, 阿里国际站, ICBU, product publishing, bulk uploads, keyword planning, inquiry optimization, category operations, SKU depth, search ranking, or import error repair."
